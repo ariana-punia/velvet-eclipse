@@ -1,19 +1,32 @@
 # Velvet Eclipse
 
-A local-first gothic celestial planner and mystery journal.
+Velvet Eclipse is a local-first gothic journal that combines daily planning, habit tracking, personal reflections, and an original monthly mystery.
 
-The grimoire includes a three-spread animated journal, six interactive dossiers, a 12-case monthly mystery archive with a next-month preview, and streak-earned wax-sealed clues. Case previews use the browser's speech synthesis; focus rain and chimes are generated locally with the Web Audio API.
+## Features
 
-## Live site
+- Seven journal sections with a responsive, animated book-inspired interface.
+- Daily task and priority tracking, plus a habit ledger with real completion history.
+- Perfect Days are calculated from completed daily tasks and habits; empty days do not count.
+- Six original mystery clues remain sealed until five consecutive Perfect Days in the current month.
+- A monthly calendar, private journal, and progress summaries derived from saved entries.
+- Twelve original monthly mysteries, selected automatically from the current calendar month.
+- No account, backend, paid API, voice narration, or audio requirement.
 
-Once the **Deploy Velvet Eclipse** GitHub Actions workflow completes, open [Velvet Eclipse on GitHub Pages](https://ariana-punia.github.io/velvet-eclipse/).
+## Run locally
 
-## Publish with GitHub Pages (no Node.js installation needed)
-1. Create a GitHub repository named `velvet-eclipse`.
-2. Upload **the contents of this folder** (not the folder itself) to the repository and commit to `main`.
-3. Open repository **Settings → Pages**.
-4. Under **Build and deployment → Source**, choose **GitHub Actions**.
-5. Open the **Actions** tab and wait for “Deploy Velvet Eclipse” to finish.
-6. Your site will be at `https://YOUR-GITHUB-USERNAME.github.io/velvet-eclipse/`.
+```sh
+npm install
+npm run dev
+```
 
-All planner data is stored in this browser using localStorage. The Vault uses a local PIN gate and lightweight browser-side obfuscation; do not store real or sensitive passwords in this demo.
+Create a production build with `npm run build`.
+
+## Publish with GitHub Pages
+
+The repository's **Deploy Velvet Eclipse** GitHub Actions workflow builds and publishes the app to GitHub Pages on pushes to `main`. Enable **Settings → Pages → Build and deployment → GitHub Actions** if Pages is not already configured.
+
+The live site is [ariana-punia.github.io/velvet-eclipse](https://ariana-punia.github.io/velvet-eclipse/).
+
+## Data and privacy
+
+The app stores its structured journal data in this browser's `localStorage`. Data is not synced to an account or sent to a backend. Clearing browser storage removes the local journal, so keep a separate backup if the records matter to you.
