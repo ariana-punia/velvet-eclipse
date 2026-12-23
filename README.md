@@ -2,6 +2,12 @@
 
 A local-first gothic celestial planner and mystery journal.
 
+The grimoire includes a three-spread animated journal, six interactive dossiers, a 12-case monthly mystery archive with a next-month preview, and streak-earned wax-sealed clues. Case previews use the browser's speech synthesis; focus rain and chimes are generated locally with the Web Audio API.
+
+## Live site
+
+Once the **Deploy Velvet Eclipse** GitHub Actions workflow completes, open [Velvet Eclipse on GitHub Pages](https://ariana-punia.github.io/velvet-eclipse/).
+
 ## Publish with GitHub Pages (no Node.js installation needed)
 1. Create a GitHub repository named `velvet-eclipse`.
 2. Upload **the contents of this folder** (not the folder itself) to the repository and commit to `main`.

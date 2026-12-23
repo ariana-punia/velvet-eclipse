@@ -164,3 +164,33 @@
  .page-turn-leaf.turn-next,.page-turn-leaf.turn-previous{animation-duration:.01ms}
  .open-book{transition:none}
 }
+
+.welcome-scroll{
+ position:fixed;z-index:20;top:0;left:50%;width:min(520px,92vw);padding:22px 18px 17px;
+ transform:translateX(-50%);text-align:center;color:#6b1725;background:linear-gradient(180deg,#f5e8c8,#e6d3a9);
+ border:1px solid #d4af37;box-shadow:0 10px 24px #0007,inset 0 0 0 5px #9b774a22;
+ font:30px 'Great Vibes',cursive;animation:scrollUnfurl 3.5s cubic-bezier(.2,.7,.25,1) both;
+}
+.welcome-scroll span{display:block;margin-top:3px;color:#a27a35;font:12px 'Cinzel Decorative',serif}
+@keyframes scrollUnfurl{0%{transform:translate(-50%,-110%) scaleY(.15);opacity:0}18%{transform:translate(-50%,0) scaleY(.15);opacity:1}38%,82%{transform:translate(-50%,0) scaleY(1);opacity:1}100%{transform:translate(-50%,-110%) scaleY(.15);opacity:0}}
+.preview-button{margin:0 0 10px;font-family:'Cinzel Decorative',serif}
+.preview-card{padding:13px;border:1px solid #b28b56;background:#f7edcf;margin:6px 0 14px}
+.preview-card h3{margin:6px 0}
+.preview-card p{font:14px/1.5 'Cormorant Garamond',serif;color:#59413b;margin:4px 0}
+.audio-notice{display:block;color:#705a43;font:italic 12px 'Cormorant Garamond',serif;margin-top:9px}
+.confirm-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.task-edit-input{flex:1;min-width:0;border:0;border-bottom:1px solid #9c794e;background:#f5e9c9;color:#392323;padding:5px;font:15px 'Cormorant Garamond',serif}
+.confirm-button,.open-button,.book-nav>button{font-family:'Great Vibes',cursive;letter-spacing:0}
+.confirm-button{font-size:21px;padding:7px 17px}
+.open-button{font-size:24px}
+.book-nav>button{font-size:19px}
+.story-preview-button{margin:0 0 12px}
+.reveal-countdown{display:flex;align-items:center;gap:10px;margin:12px 0;padding:10px 12px;border:1px solid #b99748;background:#fff2cf;color:#7a0c1e}
+.reveal-countdown span{display:grid;gap:3px}
+.reveal-countdown b{font:10px 'Cinzel Decorative',serif;letter-spacing:.08em}
+.reveal-countdown small{color:#705a43;font:12px 'Cormorant Garamond',serif}
+.secret-card{animation:vaultFlutter 4.8s ease-in-out infinite}
+.secret-card:nth-child(2n){animation-delay:-2.4s}
+@keyframes vaultFlutter{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-3px) rotate(.25deg)}}
+@media(max-width:760px){.confirm-row{align-items:flex-start;flex-direction:column}.confirm-actions{width:100%}}
+@media(prefers-reduced-motion:reduce){.welcome-scroll{animation-duration:.01ms}.secret-card{animation:none}}
